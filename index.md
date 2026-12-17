@@ -94,7 +94,8 @@ Full list on [HAL](https://cv.hal.science/thomas-georges) and [ORCID](https://or
   *Information and Software Technology, vol. 188 - September 2025*  
   Thomas Georges, Marianne Huchard, Mélanie König, Clémentine Nebut, Chouki Tibermacine
 - **Stakeholder Perceptions Before Software Product Line Migration: An Interview-Based Case Study in an SME**  
-  *Empirical Software Engineering - Under review (second revision)*  
+  [DOI](https://doi.org/10.1007/s10664-026-11015-x)  
+  *Empirical Software Engineering, vol. 32, article 91 - 2027*  
   Thomas Georges, Marianne Huchard, Mélanie König, Clémentine Nebut, Chouki Tibermacine
 
 ## Talks
